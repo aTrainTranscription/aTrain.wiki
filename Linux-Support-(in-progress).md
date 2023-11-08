@@ -15,7 +15,7 @@ Update package lists:
 
 Install dependencies:
 
-`sudo apt install ffmpeg python3 python3-pip -y`
+`sudo apt install ffmpeg python3 python3-pip python3-venv -y`
 
 Depending on your Ubuntu version, you might need to install python from a third party repository:
 
