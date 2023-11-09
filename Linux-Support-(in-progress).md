@@ -15,7 +15,7 @@ Update package lists:
 
 Install dependencies:
 
-`sudo apt install ffmpeg python3 python3-pip python3-venv -y`
+`sudo apt install ffmpeg python3 python3-pip python3-venv git -y`
 
 Depending on your Ubuntu version, you might need to install python from a third party repository:
 
@@ -24,6 +24,8 @@ Depending on your Ubuntu version, you might need to install python from a third 
 `sudo apt install python3.11`
 
 Create a virtual environment in your home folder (or any other you prefer) and activate it.
+
+`cd ~`
 
 `python3 -m venv atrain_venv`
 
