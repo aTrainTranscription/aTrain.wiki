@@ -4,7 +4,7 @@
 * We do not currently provide a flatpack, snap or debian package. Installation and start via command line, but with the aTrain user interface.
 * Currently, only CPU transcription is supported reliably.
 * Installation of additional packages via apt from the Universe repository.
-* Currently tested on: Ubuntu 23.10
+* Currently tested on: Ubuntu 23.10, 22.04 LTS
 
 
 ## Setup
