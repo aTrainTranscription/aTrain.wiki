@@ -4,7 +4,7 @@
 * We do not currently provide a flatpack, snap or debian package. Installation and start via command line, but with the aTrain user interface.
 * Currently, only CPU transcription is supported reliably.
 * Installation of additional packages via apt from the Universe repository.
-* Currently tested on: Ubuntu 23.10, 22.04 LTS
+* Currently tested on: Ubuntu 24.04 LTS
 
 
 ## Setup
@@ -15,7 +15,7 @@ Update package lists:
 
 Install dependencies:
 
-`sudo apt install ffmpeg python3 python3-pip python3-venv git -y`
+`sudo apt install ffmpeg python3 python3-pip python3-venv git build-essential libgl1-mesa-dev libcairo2 libcairo2-dev libgirepository1.0-dev libwebkit2gtk-4.0-dev -y
 
 Depending on your Ubuntu version, you might need to install python from a third party repository:
 
@@ -33,7 +33,7 @@ Create a virtual environment in your home folder (or any other you prefer) and a
 
 Now, install atrain from the github repository.
 
-`pip install aTrain@git+https://github.com/BANDAS-Center/aTrain.git --extra-index-url https://download.pytorch.org/whl/cu118`
+`pip install git+https://github.com/JuergenFleiss/aTrain.git@v1.2.1 --extra-index-url https://download.pytorch.org/whl/cu121`
 
 Next, you need aTrain to download all the necessary models for transcription and speaker detection. This has only to be done once when installing it.
 
