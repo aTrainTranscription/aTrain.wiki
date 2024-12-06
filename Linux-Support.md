@@ -1,7 +1,10 @@
+# Installers
+Deb file for beta 1.2.1 [here](https://business-analytics.uni-graz.at/de/forschen/atrain/download/).
+
 # Ubuntu (Debian) Manual Setup
 
 ## Limitations
-* We do not currently provide a flatpack, snap or debian package. Installation and start via command line, but with the aTrain user interface.
+* We do not currently provide a flatpack, snap or out of beta debian package. Installation and start via command line, but with the aTrain user interface.
 * Currently, only CPU transcription is supported reliably.
 * Installation of additional packages via apt from the Universe repository.
 * Currently tested on: Ubuntu 24.04 LTS
