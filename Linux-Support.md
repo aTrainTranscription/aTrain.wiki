@@ -36,7 +36,7 @@ Create a virtual environment in your home folder (or any other you prefer) and a
 
 Now, install atrain from the github repository.
 
-`pip install git+https://github.com/JuergenFleiss/aTrain.git@v1.2.1 --extra-index-url https://download.pytorch.org/whl/cu121`
+`pip install git+https://github.com/JuergenFleiss/aTrain.git@v1.2.4 --extra-index-url https://download.pytorch.org/whl/cu121`
 
 Next, you need aTrain to download all the necessary models for transcription and speaker detection. This has only to be done once when installing it.
 
