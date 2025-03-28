@@ -2,11 +2,11 @@
 
 As the project grows and community contributions become more frequent (thanks all!) we opted to adopt a branching model with the intention to make it easier and clearer for contributors to make pull requests.
 
-We will mainly follow the model proposed at http://nvie.com/posts/a-successful-git-branching-model/ with some exceptions. After release 1.2.4 there will be two permanent branches: `master`and `develop`.
+We will mainly follow the model proposed at http://nvie.com/posts/a-successful-git-branching-model/ with some exceptions. After release 1.2.4 there will be two permanent branches: `main`and `develop`.
 
-The `master` branch will be only be updated from `develop` for a new release. That is, each commit in `master` corresponds to a new release. In addition, there are temporary branches for bugfixes and features, which will mainly exist on developer’s forks. There may be public feature branches on aTrain in case a major feature is developed in collaboration.
+The `main` branch will be only be updated from `develop` for a new release. That is, each commit in `main` corresponds to a new release. In addition, there are temporary branches for bugfixes and features, which will mainly exist on developer’s forks. There may be public feature branches on aTrain in case a major feature is developed in collaboration.
 
-After each release, a new branch `bugfixes_for_aTrain_1.x.x` will be opened. Any pull requests for bug fixes should use this base. The `bugfixes_for_aTrain_1.x.x` branch will be merged into `master` and `develop` for minor releases.
+After each release, a new branch `bugfixes_for_aTrain_1.x.x` will be opened. Any pull requests for bug fixes should use this base. The `bugfixes_for_aTrain_1.x.x` branch will be merged into `main` and `develop` for minor releases.
 
 # Contributing the code
 
@@ -24,7 +24,7 @@ aTrain maintainers may:
 
 # Releases policy
 
-Once `develop` reaches a state which justifies a new release, then there will be one additional house-keeping commit on `develop` (update version number, changelog, install and update instructions), and `develop` will be merged into `master`. The commit will be tagged as a release.
+Once `develop` reaches a state which justifies a new release, then there will be one additional house-keeping commit on `develop` (update version number, changelog, install and update instructions), and `develop` will be merged into `main`. The commit will be tagged as a release.
 
 Release numbers conform to the following scheme: X.Y.Z with X, Y, Z natural numbers. Bugfixes and minor feature improvements (all of which do not feature any change to the database structure) result in an increase of Z. New features result in an increase of Y and setting Z to zero. Major new versions of aTrain with significant new features or code-rewriting will result in an increase of X and in setting Y and Z to zero. “alpha” and “beta” may be added to versions which are not stable yet but which nevertheless are proposed to the public for testing.
 
