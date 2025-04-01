@@ -18,13 +18,7 @@ Update package lists:
 
 Install dependencies:
 
-`sudo apt install ffmpeg python3 python3-pip python3-venv git build-essential libgl1-mesa-dev libcairo2 libcairo2-dev libgirepository1.0-dev libwebkit2gtk-4.0-dev -y
-
-Depending on your Ubuntu version, you might need to install python from a third party repository:
-
-`sudo add-apt-repository ppa:deadsnakes/ppa`
-
-`sudo apt install python3.11`
+`sudo apt install ffmpeg python3 python3-pip python3-venv git build-essential libgl1-mesa-dev libcairo2 libcairo2-dev libgirepository1.0-dev libwebkit2gtk-4.1-dev -y
 
 Create a virtual environment in your home folder (or any other you prefer) and activate it.
 
@@ -34,9 +28,9 @@ Create a virtual environment in your home folder (or any other you prefer) and a
 
 `source atrain_venv/bin/activate`
 
-Now, install atrain from the github repository.
+Now, install atrain from the github repository (currently only the bugfix branch works).
 
-`pip install git+https://github.com/JuergenFleiss/aTrain.git@v1.2.4 --extra-index-url https://download.pytorch.org/whl/cu121`
+`pip install git+https://github.com/JuergenFleiss/aTrain.git@bugfixes_for_aTrain_1.3.0 --extra-index-url https://download.pytorch.org/whl/cu121`
 
 Next, you need aTrain to download all the necessary models for transcription and speaker detection. This has only to be done once when installing it.
 
@@ -55,3 +49,11 @@ If you already installed aTrain, you can start it by:
 
 `aTrain start`
 
+
+Depending on your Ubuntu version, you might need to install python 3.12 (the default one in 24.04) from a third party repository:
+
+`sudo add-apt-repository ppa:deadsnakes/ppa`
+
+`sudo apt install python3.12`
+
+Then run the commands with python 3.12
