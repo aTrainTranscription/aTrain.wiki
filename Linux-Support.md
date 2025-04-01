@@ -18,7 +18,7 @@ Update package lists:
 
 Install dependencies:
 
-`sudo apt install ffmpeg python3 python3-pip python3-venv git build-essential libgl1-mesa-dev libcairo2 libcairo2-dev libgirepository1.0-dev libwebkit2gtk-4.1-dev -y
+`sudo apt install ffmpeg python3 python3-pip python3-venv git build-essential libgl1-mesa-dev libcairo2 libcairo2-dev libgirepository1.0-dev libwebkit2gtk-4.1-dev -y`
 
 Create a virtual environment in your home folder (or any other you prefer) and activate it.
 
