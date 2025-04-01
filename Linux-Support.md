@@ -36,7 +36,7 @@ Next, you need aTrain to download all the necessary models for transcription and
 
 `aTrain init`
 
-You are now ready to start aTrain. The following command should open a webrowser window with the user interface.
+You are now ready to start aTrain. The following command should open the user interface.
 
 `aTrain start`
 
