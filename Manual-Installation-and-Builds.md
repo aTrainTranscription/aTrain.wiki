@@ -16,8 +16,8 @@ Install aTrain
 ```
 pip install aTrain@git+https://github.com/JuergenFleiss/aTrain.git --extra-index-url https://download.pytorch.org/whl/cu128
 ```
-Download ffmpeg and all required models from Whisper and pyannote.audio with a console script
-Note: The user version in the Microsoft store has those assets already included. 
+Download all required models from Whisper and pyannote.audio with a console script:
+
 ```
 aTrain init
 ```
