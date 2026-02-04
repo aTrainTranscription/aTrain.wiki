@@ -49,7 +49,7 @@ pip install pyinstaller
 ```
 Build the executable using the provided instruction in the file "build.spec"
 ```
-pyinstaller build.spec
+pyinstaller freeze.spec
 ```
 Congratulations! You just built a standalone executable for aTrain.  
 \
